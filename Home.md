@@ -1,6 +1,14 @@
 Welcome to the TheCOOrP wiki!
 
-# Словарь терминов и непонятных фраз
+### Project Context diagram
+
+![Project Contexy Diagram](docs/img/Diagram.jpeg)
+
+### Feature roadmap
+
+![Roadmap](docs/img/Roadmap.png)
+
+### Словарь терминов и непонятных фраз
 
 1.  **Психическое здоровье (SP, Sanity Points)** — очки рассудка агента. При их потере агент впадает в панику.
 2.  **Белый/чёрный урон (White/Black damage)** — типы урона, которые могут восстанавливать SP агента.
