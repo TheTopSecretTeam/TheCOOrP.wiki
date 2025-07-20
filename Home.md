@@ -2,11 +2,11 @@ Welcome to the TheCOOrP wiki!
 
 ### Project Context diagram
 
-![Project Contexy Diagram](docs/img/Diagram.jpeg)
+![Project Contexy Diagram](https://github.com/TheTopSecretTeam/TheCOOrP/blob/dev/docs/img/Diagram.jpeg)
 
 ### Feature roadmap
 
-![Roadmap](docs/img/Roadmap.png)
+![Roadmap](https://github.com/TheTopSecretTeam/TheCOOrP/blob/dev/docs/img/Roadmap.jpg)
 
 ### Словарь терминов и непонятных фраз
 
